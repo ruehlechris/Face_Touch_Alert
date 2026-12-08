@@ -6,6 +6,8 @@ All processing happens on your Mac with Apple's Vision framework. No frames are 
 
 I noticed I'd picked up the habit of touching my face whenever I'm concentrating, and most of my focused time is spent at the computer. Face Touch Alert watches for it while I work and gives me a quick nudge each time without interrupting my flow of work, so I can catch the habit in the moment and gradually break it.
 
+<img width="514" height="151" alt="image" src="https://github.com/user-attachments/assets/07ff47bb-bf2c-43f6-a721-fae50b9fb53a" />
+
 ## Requirements
 
 - macOS 14 or later
