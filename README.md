@@ -4,6 +4,8 @@ A macOS menu bar app that uses your Mac's camera to notice when you touch your f
 
 All processing happens on your Mac with Apple's Vision framework. No frames are stored or sent anywhere.
 
+I noticed I'd picked up the habit of touching my face whenever I'm concentrating, and most of my focused time is spent at the computer. Face Touch Alert watches for it while I work and gives me a quick nudge each time without interrupting my flow of work, so I can catch the habit in the moment and gradually break it.
+
 ## Requirements
 
 - macOS 14 or later
